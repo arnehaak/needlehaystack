@@ -1,0 +1,7 @@
+# Build artifacts
+/build_output/
+
+# Go workspace file
+go.work
+go.work.sum
+
